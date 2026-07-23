@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f2f5f9;
+    color: #333;
+}
+
+/* Navbar Style */
+.navbar {
+    background-color: #1c2b36;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    object-fit: cover;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-weight: 600;
+    font-size: 14px;
+    color: #43b02a; /* Green check tone/text */
+}
+
+.abc-id {
+    font-size: 12px;
+    color: #b0bec5;
+}
+
+.help-btn {
+    background-color: #e53935;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.help-btn:hover {
+    background-color: #c62828;
+}
+
+/* Hero Banner */
+.hero-banner {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://media.licdn.com/dms/image/v2/C4D05AQGArzt6xIa9DQ/videocover-low/videocover-low/0/1654683100667?e=2147483647&v=beta&t=V9w-I0XFzK2C31dip1q6G31bKAvZrva9-dE8Eb7IhNk') no-repeat center center/cover;
+    height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 10%;
+    color: white;
+}
+
+.hero-overlay {
+    max-width: 650px;
+}
+
+.hero-overlay h1 {
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #20b2aa;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.hero-overlay p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #e0e0e0;
+}
+
+/* Main Container */
+.main-container {
+    max-width: 1100px;
+    margin: -40px auto 40px auto;
+    padding: 0 15px;
+    position: relative;
+    z-index: 10;
+}
+
+/* Cards Style */
+.card {
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.card-header {
+    background: linear-gradient(to right, #0d5cb6, #1e7bd6);
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-body {
+    padding: 20px 25px;
+}
+
+.card-body p {
+    margin-bottom: 10px;
+}
+
+.card-body a {
+    color: #1a73e8;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.card-body a:hover {
+    text-decoration: underline;
+}
+
+.card-body i {
+    color: #1a73e8;
+    margin-right: 5px;
+}
+
+/* Sub-list inside Examinations */
+.sub-list {
+    margin-left: 45px;
+    margin-bottom: 15px;
+}
+
+.sub-list li {
+    margin-bottom: 6px;
+}
+
+/* Footer Style */
+.footer {
+    background-color: #1b2631;
+    color: #a0aab2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+    font-size: 13px;
+}
+
+.footer-left h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.dmca-badge {
+    border: 1px solid #4a5a67;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    color: #ccc;
+    font-size: 11px;
+}
+
+.footer-right {
+    text-align: right;
+}
+
+.footer-right a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.footer-right a:hover {
+    text-decoration: underline;
+}
